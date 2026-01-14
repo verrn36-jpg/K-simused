@@ -10,7 +10,7 @@ Mis valemiga saab isiku nimi kujul „Perenimi, Eesnimi“?
 Küsimus 3. Excel funktsioonid:
 Lahtris A4 on antud eesnimi.
 Mis valemiga saab eesnime kõik tähed suurteks tähtedeks?
-
+=UPPER(A4)
 Küsimus 4. Excel funktsioonid:
 Lahtris A5 on antud tekst.
 Mis valemiga saab teada, mitu märki tekstis on?
