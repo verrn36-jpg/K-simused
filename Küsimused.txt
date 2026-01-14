@@ -14,7 +14,7 @@ Mis valemiga saab eesnime kõik tähed suurteks tähtedeks?
 Küsimus 4. Excel funktsioonid:
 Lahtris A5 on antud tekst.
 Mis valemiga saab teada, mitu märki tekstis on?
-
+=LEN(A5)
 Küsimus 5. Excel funktsioonid:
 Lahtris A6 on antud eesnimi ja lahtris B6 on antud perenimi.
 Mis valemiga saab isiku initsiaalid kujul „E.P.“?
