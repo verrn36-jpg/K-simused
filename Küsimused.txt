@@ -1,11 +1,12 @@
 Küsimus 1. Excel funktsioonid:
 Lahtris A2 on antud eesnimi ja lahtris B2 on antud perenimi.
 Mis valemiga saab isiku täisnimi kujul "Eesnimi Perenimi"?
+=A2&" "&B2
 
 Küsimus 2. Excel funktsioonid:
 Lahtris A3 on antud eesnimi ja lahtris B3 on antud perenimi.
 Mis valemiga saab isiku nimi kujul „Perenimi, Eesnimi“?
-
+=B3&" "&A3
 Küsimus 3. Excel funktsioonid:
 Lahtris A4 on antud eesnimi.
 Mis valemiga saab eesnime kõik tähed suurteks tähtedeks?
